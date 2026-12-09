@@ -1,0 +1,16 @@
+{
+  "name": "nebritravel-backend",
+  "version": "1.0.0",
+  "description": "API de Nebritravel (rutas -> controladores -> consultas)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "db:tablas": "node --env-file-if-exists=.env scripts/db-tablas.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.26.1"
+  }
+}
